@@ -1,0 +1,22 @@
+base_url: "https://template.dev.mhp.ukri.org/"
+browsers:
+  - chromium  # For Chrome/Edge
+  - firefox
+  - webkit    # For Safari emulation
+mobile_viewports:
+  - name: mobile
+    width: 375
+    height: 667  # iPhone-like
+  - name: tablet
+    width: 768
+    height: 1024  # iPad-like
+test_data:
+  valid_form:
+    name: "Test User"
+    email: "test@example.com"
+    message: "Hello, this is a test!"
+  invalid_form:
+    name: ""
+    email: "invalid"
+    message: ""
+load_time_threshold: 3  # Seconds for page load test
